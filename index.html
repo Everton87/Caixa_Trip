@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Caixa Trip</title>
+    <link rel="icon" href="img/favicon.jpg">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/header_sidebar.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/produtos.css">
+    <link rel="stylesheet" href="css/depoimentos.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img class="header-img" src="img/caixatrip-logo.png" alt="Logo da Caixa Trip">
+        <nav>
+            <ul>
+                <li><a href="#">Início</a></li>
+                <li><a href="#produtos">Destinos</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#" class="btn-contato">Contato</a></li>
+            </ul>
+        </nav>
+        <button class="header-menu">☰</button>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-img">
+            <picture>
+                <source srcset="img/hero-banner-mobile.jpg" media="(max-width: 768px)">
+                <img src="img/hero-banner.jpg" alt="Banner principal">
+            </picture>
+        </div>
+    </section>
+
+    <!-- MAIN + SIDEBAR -->
+    <div class="container">
+
+        <!-- PRODUTOS (CONTEÚDO PRINCIPAL) -->
+        <main id="produtos">
+            <h2 class="section-titulo">Destinos em Destaque</h2>
+            <div class="produtos">
+                <a href="riodejaneiro.html" class="produto">
+                    <img src="img/riodejaneiro.jpg" alt="Imagem do Rio de Janeiro">
+                    <h3 class="produto-titulo">Rio de Janeiro - RJ</h3>
+                    <p class="produto-descricao">Praias famosas, paisagens incríveis e pontos turísticos únicos em um só
+                        lugar.</p>
+                </a>
+
+                <a href="salvador.html" class="produto">
+                    <img src="img/salvador.jpg" alt="Imagem de Salvador">
+                    <h3 class="produto-titulo">Salvador - BA</h3>
+                    <p class="produto-descricao">Cultura vibrante, história rica e praias paradisíacas cheias de
+                        energia.</p>
+                </a>
+
+                <a href="penha.html" class="produto">
+                    <img src="img/penha.jpg" alt="Imagem do Beto Carrero World">
+                    <h3 class="produto-titulo">Penha - SC</h3>
+                    <p class="produto-descricao">Diversão garantida com atrações para todas as idades no maior parque do
+                        país.</p>
+                </a>
+            </div>
+
+            <!-- DEPOIMENTOS -->
+            <section class="depoimentos" id="depoimentos">
+                <div class="depoimentos-titulo">
+                    <h2 class="section-titulo">Depoimentos dos nossos clientes:</h2>
+                </div>
+
+                <div class="depoimentos-articles">
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Excelentes pacotes, recomendo demais!"</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente1.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Maria Clara</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Atendimento rápido e a viagem foi impecável."</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente2.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Alberto Fritz</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Voltarei a contratar com certeza."</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente3.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Fernando Alcantara</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">☆</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Experiência maravilhosa! Tudo perfeito."</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente1.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Ana Beatriz</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Melhor agência de viagens que já utilizei."</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente2.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Carlos Eduardo</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Roteiros incríveis e suporte fantástico!"</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente3.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Juliana Moraes</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Preços justos e passeios inesquecíveis."</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente1.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Sofia Almeida</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="depoimento">
+                        <div class="header-depoimento">
+                            <p class="dp-texto">"Superou todas as minhas expectativas!"</p>
+                        </div>
+
+                        <div class="footer-depoimento">
+                            <div class="footer-depoimento-img">
+                                <img src="img/avatar-cliente2.png" alt="Imagem do perfil do cliente">
+                            </div>
+
+                            <div class="footer-depoimento-texto">
+                                <h4 class="nome-cliente">Marcos Lima</h4>
+                                <div class="rating">
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                    <span class="stars">★</span>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h3>Outros Destinos</h3>
+
+            <div class="regiao">
+                <h4>Sudeste</h4>
+                <ul>
+                    <li><a href="#" class="btn-resumo" data-cidade="São Paulo - SP" data-resumo="A maior metrópole do Brasil, conhecida por sua gastronomia diversificada, vida cultural intensa e polos de negócios globais.">São Paulo - SP</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Belo Horizonte - MG" data-resumo="Famosa pela hospitalidade mineira, arquitetura de Niemeyer na Pampulha e seus deliciosos botecos.">Belo Horizonte - MG</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Vitória - ES" data-resumo="Uma capital cercada por praias belíssimas e uma rica história cultural, perfeita para quem busca tranquilidade e beleza natural.">Vitória - ES</a></li>
+                </ul>
+            </div>
+
+            <div class="regiao">
+                <h4>Nordeste</h4>
+                <ul>
+                    <li><a href="#" class="btn-resumo" data-cidade="Fortaleza - CE" data-resumo="Terra do sol com praias incríveis, Beach Park e uma vibrante vida noturna com muito forró e humor.">Fortaleza - CE</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Recife - PE" data-resumo="A Veneza Brasileira, rica em história, frevo, maracatu e um litoral deslumbrante na vizinha Porto de Galinhas.">Recife - PE</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Natal - RN" data-resumo="A Cidade do Sol, famosa por suas dunas maravilhosas, passeios de buggy e as águas claras de Ponta Negra.">Natal - RN</a></li>
+                </ul>
+            </div>
+
+            <div class="regiao">
+                <h4>Sul</h4>
+                <ul>
+                    <li><a href="#" class="btn-resumo" data-cidade="Florianópolis - SC" data-resumo="A Ilha da Magia conta com dezenas de praias paradisíacas, ótima gastronomia de frutos do mar e natureza exuberante.">Florianópolis - SC</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Curitiba - PR" data-resumo="Referência em urbanismo, com parques belíssimos como o Jardim Botânico e uma forte herança cultural europeia.">Curitiba - PR</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Gramado - RS" data-resumo="O charme europeu na Serra Gaúcha. Muito famosa pelo fondue, chocolates artesanais e seu clima aconchegante de inverno.">Gramado - RS</a></li>
+                </ul>
+            </div>
+
+            <div class="regiao">
+                <h4>Centro-Oeste</h4>
+                <ul>
+                    <li><a href="#" class="btn-resumo" data-cidade="Brasília - DF" data-resumo="A capital do país, um museu a céu aberto com sua impressionante arquitetura modernista assinada por Oscar Niemeyer.">Brasília - DF</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Bonito - MS" data-resumo="A capital do ecoturismo no Brasil, onde você flutua em rios de águas cristalinas cheios de peixes e explora grutas incríveis.">Bonito - MS</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Chapada dos Veadeiros - GO" data-resumo="Um santuário do cerrado com cachoeiras monumentais, trilhas deslumbrantes e uma energia mística única.">Chapada dos Veadeiros - GO</a></li>
+                </ul>
+            </div>
+
+            <div class="regiao">
+                <h4>Norte</h4>
+                <ul>
+                    <li><a href="#" class="btn-resumo" data-cidade="Manaus - AM" data-resumo="A porta de entrada para a Floresta Amazônica, unindo natureza colossal e tesouros arquitetônicos como o Teatro Amazonas.">Manaus - AM</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Belém - PA" data-resumo="Rica em cultura e sabores exóticos. O Mercado Ver-o-Peso e a culinária com açaí e tucupi são experiências imperdíveis.">Belém - PA</a></li>
+                    <li><a href="#" class="btn-resumo" data-cidade="Porto Velho - RO" data-resumo="História ligada à ferrovia Madeira-Mamoré e ponto de partida para aventuras inesquecíveis na bacia amazônica.">Porto Velho - RO</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-sidebar">
+                <a href="#">Política de Privacidade</a>
+                <a href="#">Termos de Uso</a>
+                <a href="#" class="btn-contato">Contato</a>
+            </div>
+        </aside>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2026 Caixa Trip - Todos os direitos reservados</p>
+
+        <div class="footer-links">
+            <a href="#">Política de Privacidade</a>
+            <a href="#">Termos de Uso</a>
+            <a href="#" class="btn-contato">Contato</a>
+        </div>
+    </footer>
+
+    <!-- MODAL DE CONTATO -->
+    <div id="modal-contato" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal">&times;</span>
+            <h2>Entre em Contato</h2>
+            <p>Deixe sua mensagem e entraremos em contato o mais rápido possível!</p>
+            <form id="form-contato">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu E-mail" required>
+                <textarea placeholder="Sua Mensagem" rows="4" required></textarea>
+                <button type="submit" class="btn-enviar-contato">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL DE RESUMO DE DESTINO -->
+    <div id="modal-resumo" class="modal">
+        <div class="modal-content">
+            <span class="fechar-modal-resumo fechar-modal">&times;</span>
+            <h2 id="resumo-titulo">Nome da Cidade</h2>
+            <p id="resumo-texto" style="margin-top: 15px; margin-bottom: 25px; line-height: 1.5; color: var(--cor-azulescuro);">Resumo da cidade vai aqui.</p>
+            <button class="btn-enviar-contato btn-fechar-resumo">Legal!</button>
+        </div>
+    </div>
+
+</body>
+
+<script src="script.js"></script>
+
+</html>

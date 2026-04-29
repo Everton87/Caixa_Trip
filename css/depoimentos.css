@@ -1,0 +1,59 @@
+/* ======== DEPOIMENTOS (FLEXBOX) ======== */
+.depoimentos {
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+    gap: 5px;
+}
+
+.depoimentos-articles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.depoimento {
+    background: var(--cor-branco);
+    padding: 8px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.footer-depoimento {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.footer-depoimento-img img {
+    height: 100px;
+}
+
+.footer-depoimento-texto {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.dp-texto {
+    font-size: 20px;
+    font-style: italic;
+    font-family: var(--font-montserrat);
+    color: var(--cor-azulescuro);
+}
+
+.nome-cliente {
+    font-size: 18px;
+    font-family: var(--font-roboto);
+    color: var(--cor-laranja);
+}
+
+.stars {
+    font-size: 24px;
+    color: gold;
+}
